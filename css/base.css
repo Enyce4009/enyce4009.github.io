@@ -37,3 +37,7 @@ footer {
   padding-top: 24px;
   border-top: 1px solid var(--border);
 }
+
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+nav { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+main { overflow-wrap: anywhere; }
