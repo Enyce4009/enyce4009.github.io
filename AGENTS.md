@@ -62,3 +62,9 @@ Every change goes through a pull request. Never commit or push directly to `main
 - CSS: one property per line; short one-line rules are fine (`a { color: var(--accent); }`).
 - Friendly, first-person, plain-language copy, matching the existing text.
 - Commit messages: short, imperative, sentence case (for example "Add custom 404 page").
+
+## Coordination and approvals
+- Read the latest branch and open PRs before editing; coordinate overlapping changes with other agents.
+- Use a separate branch and PR; never merge or change repository/account permissions without owner approval.
+- Never publish secrets, private repository details, personal information or unverified business claims.
+- Run the quality workflow and review its results before requesting a merge. Report failures and unverified checks explicitly.
